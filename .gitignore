@@ -1,0 +1,49 @@
+# Face Emotion Detection
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
+
+# TensorFlow / Models
+*.h5
+*.keras
+*.tflite
+*.pb
+saved_model/
+models/*.h5
+models/*.keras
+training_logs/
+
+# Data
+data/*.csv
+data/train/
+data/test/
+data/validation/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs
+*.log
